@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Rayyan Harith Ahmad Rozley</title>
+<meta name="claude:search" content="Personal portfolio of Rayyan Harith Ahmad Rozley, CEO of lco. Corporation and student inventor from Kolej Yayasan Saad Melaka. Covers experience, the SihatBot telemedicine app, awards and press. Black and white corporate design, similar to an executive profile or company leadership page.">
 <meta name="description" content="Official site of Rayyan Harith Ahmad Rozley. CEO of lco. Corporation, Senior Programmer, Entrepreneur, Inventor, and student from Kolej Yayasan Saad Melaka.">
 <link rel="canonical" href="https://www.rayyanharith.me/">
 <link rel="icon" type="image/png" href="/img/favicon.png">
@@ -13,419 +13,322 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0e1116;--surface:#151a22;--raised:#1b222d;--line:#262e3a;--text:#e8eaef;--muted:#9aa4b5;--accent:#c9a45c;--accent-ink:#1a1405;--serif:'Newsreader',Georgia,serif;--sans:'Inter',system-ui,sans-serif;color-scheme:dark}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{background:var(--bg);color:var(--text);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-img{max-width:100%;display:block}
-.shell{display:grid;grid-template-columns:340px 1fr;min-height:100vh}
+:root{--bg:#fff;--fg:#000;--mut:#595959;--line:#d9d9d9;--ibg:#000;--ifg:#fff;--imut:#a6a6a6;--iline:#333;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--fg:#fff;--mut:#a6a6a6;--line:#2e2e2e;--ibg:#fff;--ifg:#000;--imut:#595959;--iline:#d9d9d9}}
+:root[data-theme="dark"]{--bg:#000;--fg:#fff;--mut:#a6a6a6;--line:#2e2e2e;--ibg:#fff;--ifg:#000;--imut:#595959;--iline:#d9d9d9}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
 
-/* Exploded-view R (three.js) */
-.stage{position:relative;margin-top:28px;height:clamp(190px,30vh,250px);flex:none}
-.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.stage svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
-.tag{position:absolute;right:0;width:100px;transform:translateY(-50%);padding:4px 0 4px 10px;border-left:1px solid var(--line);font-size:12px;line-height:1.2;color:var(--muted);text-decoration:none;transition:color .25s,border-color .25s}
-.tag.on{color:var(--text);border-left-color:var(--accent)}
-.tag[data-part=bowl]{top:12%}.tag[data-part=counter]{top:37%}.tag[data-part=stem]{top:62%}.tag[data-part=leg]{top:87%}
+/* Header */
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:24px}
+.brand{font-weight:600;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:28px;overflow-x:auto;scrollbar-width:none}
+nav a{font-size:14px;color:var(--mut);text-decoration:none;white-space:nowrap;padding:4px 0}
+nav a:hover{color:var(--fg)}
 
-/* Rail */
-.rail{position:sticky;top:0;height:100vh;overflow-y:auto;scrollbar-width:none;padding:36px 32px;border-right:1px solid var(--line);display:flex;flex-direction:column;background:var(--bg)}
-.mark{font:500 22px var(--serif);text-decoration:none;color:var(--accent);letter-spacing:.02em}
-.rail h1{font:500 26px/1.2 var(--serif);margin:28px 0 6px}
-.rail .role{color:var(--muted);font-size:14px}
-.rail nav{margin-top:20px;display:flex;flex-direction:column;gap:2px}
-.rail nav a{padding:6px 0 6px 14px;border-left:2px solid transparent;color:var(--muted);text-decoration:none;font-size:14px;transition:color .2s,border-color .2s}
-.rail nav a:hover{color:var(--text)}
-.rail nav a.on{color:var(--text);border-left-color:var(--accent)}
-.rail .contact{margin-top:auto;display:grid;gap:10px;font-size:14px}
-.btn{display:inline-block;padding:10px 16px;border-radius:6px;text-decoration:none;font-weight:600;font-size:14px;text-align:center}
-.btn.solid{background:var(--accent);color:var(--accent-ink)}
-.btn.solid:hover{background:#d8b574}
-.btn.ghost{border:1px solid var(--line);color:var(--text)}
-.btn.ghost:hover{border-color:var(--accent)}
+/* Hero */
+.hero{padding:clamp(72px,12vw,160px) 0 clamp(56px,8vw,96px)}
+.hero h1{font-weight:600;font-size:clamp(44px,9vw,128px);line-height:.95;letter-spacing:-.045em;max-width:12ch}
+.hero .role{margin-top:32px;font-size:clamp(18px,2vw,24px);color:var(--mut);max-width:34ch;line-height:1.4}
+.hero .role b{color:var(--fg);font-weight:500}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.btn{display:inline-block;padding:13px 24px;font-size:14px;font-weight:500;text-decoration:none;border:1px solid var(--fg);border-radius:2px}
+.btn.solid{background:var(--fg);color:var(--bg)}
+.btn.ghost:hover{background:var(--fg);color:var(--bg)}
 
-/* Main */
-main{padding:0 clamp(24px,6vw,96px);max-width:1100px}
-section{padding:88px 0;border-bottom:1px solid var(--line)}
-section:last-of-type{border-bottom:0}
-h2{font:400 clamp(28px,3.4vw,40px)/1.2 var(--serif);margin-bottom:40px;max-width:22ch}
-.lead{font:400 clamp(30px,4.4vw,52px)/1.18 var(--serif);max-width:20ch;margin-bottom:28px}
-.lead em{font-style:normal;color:var(--accent)}
-.sub{color:var(--muted);max-width:60ch;font-size:18px}
-.sub strong{color:var(--text);font-weight:500}
+/* Facts */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--fg)}
+.facts div{padding:24px 24px 24px 0}
+.facts small{display:block;font-size:13px;color:var(--mut);margin-bottom:8px}
+.facts p{font-size:15px;line-height:1.5;font-weight:500}
+.facts p+p{margin-top:6px}
 
-/* Figures */
-.figures{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:1px solid var(--line)}
-.figures div{padding:24px 24px 0 0}
-.figures span{display:block;font-size:13px;color:var(--accent);margin-bottom:8px}
-.figures b{display:block;font:400 21px/1.3 var(--serif);color:var(--text)}
-.figures b.list{font-size:15px;line-height:1.4}
-.figures b.list i{display:block;font-style:normal;padding:8px 0;border-top:1px solid var(--line)}
-.figures b.list i:first-child{padding-top:0;border-top:0}
-.figures b.list i:last-child{padding-bottom:0}
+/* Sections */
+section{padding:clamp(64px,9vw,120px) 0;border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 2.2fr;gap:clamp(24px,5vw,80px)}
+h2{font-weight:600;font-size:clamp(28px,3.2vw,40px);letter-spacing:-.03em;line-height:1.1}
+.intro{font-size:clamp(20px,2.4vw,28px);line-height:1.4;letter-spacing:-.015em;max-width:30ch}
+.intro+.intro{margin-top:20px;color:var(--mut)}
 
-/* Ledger rows */
-.row{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:32px 0;border-top:1px solid var(--line)}
+/* Rows */
+.row{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:32px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:1px solid var(--fg)}
 .row:last-child{border-bottom:1px solid var(--line)}
-.when{font-size:14px;color:var(--muted);padding-top:4px}
-.row h3{font:500 22px/1.3 var(--serif)}
-.org{font-size:14px;color:var(--accent);margin:2px 0 10px}
-.row p{color:var(--muted);max-width:62ch}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.tags span{font-size:12px;padding:3px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)}
-.sub-role{margin-top:20px;padding-left:16px;border-left:1px solid var(--line)}
-.sub-role h4{font:500 16px var(--sans)}
-.sub-role p{font-size:14px}
-.row a.link{color:var(--accent);text-underline-offset:3px}
+.when{font-size:14px;color:var(--mut);padding-top:3px}
+.row h3{font-weight:600;font-size:20px;letter-spacing:-.015em;line-height:1.3}
+.org{font-size:15px;color:var(--mut);margin:2px 0 12px}
+.row p{color:var(--mut);max-width:62ch}
+.row p+p{margin-top:12px}
+.skills{margin-top:14px;font-size:14px;color:var(--fg)}
+.row a.link{color:var(--fg)}
+.meetings{margin-top:24px;display:grid;gap:0;border-top:1px solid var(--line)}
+.meetings div{padding:16px 0;border-bottom:1px solid var(--line)}
+.meetings b{display:block;font-weight:500;font-size:15px}
+.meetings span{font-size:14px;color:var(--mut)}
 
-/* Media tiles */
-.tile{position:relative;border:1px solid var(--line);border-radius:8px;overflow:hidden;cursor:zoom-in;background:var(--surface);padding:0;display:block;width:100%;color:inherit}
-.tile img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-.tile:hover img{transform:scale(1.03)}
-.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
-.strip .tile{aspect-ratio:16/10}
-.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.phones .tile{aspect-ratio:9/16}
-
-/* Flagship */
-.flag{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
-.flag .logo{height:72px;width:auto;margin-bottom:24px;background:#fff;padding:12px 20px;border-radius:10px}
-.flag p{color:var(--muted);margin-bottom:24px;max-width:52ch}
-.flag .grant{display:inline-block;font-size:13px;font-weight:600;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:4px 14px;margin-bottom:20px}
-dl{display:grid;border-top:1px solid var(--line)}
-dl div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}
-dt{color:var(--muted)}
+/* Flagship (inverted) */
+.flagship{background:var(--ibg);color:var(--ifg);border-top:0}
+.flagship h2{font-size:clamp(40px,7vw,96px);letter-spacing:-.045em;line-height:.95}
+.flagship .lead{margin-top:28px;font-size:clamp(18px,2vw,22px);color:var(--imut);max-width:44ch;line-height:1.5}
+.flagship .grant{display:inline-block;margin-top:32px;padding:6px 14px;border:1px solid var(--ifg);font-size:14px;font-weight:500;border-radius:2px}
+.flagship dl{margin-top:72px;border-top:1px solid var(--ifg)}
+.flagship dl div{display:grid;grid-template-columns:220px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--iline)}
+.flagship dt{color:var(--imut);font-size:14px}
+.flagship dd{font-size:16px}
+.modules{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:72px;border-top:1px solid var(--ifg)}
+.modules div{padding:24px 32px 0 0}
+.modules h3{font-weight:600;font-size:18px;margin-bottom:8px;letter-spacing:-.01em}
+.modules p{font-size:14px;color:var(--imut);max-width:36ch}
 
 /* Recognition */
-.ledger{width:100%;border-collapse:collapse}
-.ledger th{font-weight:500;font-size:13px;color:var(--muted);text-align:left;padding:0 16px 12px 0;border-bottom:1px solid var(--line)}
-.ledger td{padding:20px 16px 20px 0;border-bottom:1px solid var(--line);vertical-align:top}
-.ledger td:first-child{font:500 18px/1.35 var(--serif);max-width:34ch}
-.ledger td.yr{color:var(--muted);font-size:14px;white-space:nowrap}
-.res{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px}
-.res i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
-.g{background:#d4af37}.s{background:#b9c0cc}.b{background:#b0733a}.h{background:var(--accent)}
-.note{color:var(--muted);font:400 14px/1.5 var(--sans);margin-top:6px}
-.academic{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:64px}
-.academic h3{font:500 18px var(--serif);margin:12px 0 6px}
-.academic p{font-size:14px;color:var(--muted)}
-.academic .imgs{display:flex;gap:8px;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
-.academic img{flex:1 1 0;min-width:0;height:90px;object-fit:contain}
+.table-scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th{text-align:left;font-weight:500;font-size:13px;color:var(--mut);padding:0 16px 12px 0;border-bottom:1px solid var(--fg)}
+td{padding:24px 16px 24px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+td:first-child{font-weight:500;font-size:17px;max-width:36ch;line-height:1.35}
+td small{display:block;font-weight:400;font-size:14px;color:var(--mut);margin-top:6px;line-height:1.5}
+td.yr{color:var(--mut);white-space:nowrap}
+.awards{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:64px}
+.awards h3{font-weight:600;font-size:17px;letter-spacing:-.01em;padding-top:16px;border-top:1px solid var(--fg)}
+.awards p{font-size:14px;color:var(--mut);margin-top:6px}
 
-/* CTA */
-.cta h2{max-width:16ch;margin-bottom:20px}
-.cta .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
-footer{padding:32px 0 48px;font-size:13px;color:var(--muted)}
+/* Press */
+.press a{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:24px 0;border-top:1px solid var(--line);text-decoration:none}
+.press a:last-child{border-bottom:1px solid var(--line)}
+.press a span:last-child{font-size:18px;font-weight:500;letter-spacing:-.01em;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:5px}
+.press a:hover span:last-child{text-decoration-color:var(--fg)}
+.press .when{padding-top:3px}
 
-/* Lightbox */
-#lb{position:fixed;inset:0;z-index:50;background:rgba(6,8,12,.92);display:none;align-items:center;justify-content:center;padding:24px}
-#lb.open{display:flex}
-.lb-box{display:grid;grid-template-columns:1fr 340px;max-width:1100px;width:100%;max-height:90vh;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.lb-box .pic{background:#000;display:flex;align-items:center;justify-content:center;min-height:0}
-.lb-box img{max-height:90vh;object-fit:contain}
-.lb-box .txt{padding:32px;overflow:auto}
-.lb-box h3{font:500 22px var(--serif);margin-bottom:14px}
-.lb-box .txt div{color:var(--muted);font-size:14px}
-.lb-ctl{position:absolute;top:20px;right:24px;display:flex;gap:8px;z-index:2}
-.lb-ctl button{background:var(--raised);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer;font:500 13px var(--sans)}
-.lb-ctl button:hover{border-color:var(--accent)}
+/* Contact */
+.contact{background:var(--ibg);color:var(--ifg);border-top:0}
+.contact h2{font-size:clamp(32px,5.5vw,72px);letter-spacing:-.04em;line-height:1;max-width:16ch}
+.contact p{margin-top:24px;color:var(--imut);font-size:18px}
+.contact .btn{border-color:var(--ifg)}
+.contact .btn.solid{background:var(--ifg);color:var(--ibg)}
+.contact .btn.ghost{color:var(--ifg)}
+.contact .btn.ghost:hover{background:var(--ifg);color:var(--ibg)}
+footer{background:var(--ibg);color:var(--imut);font-size:13px;padding:0 0 calc(32px + env(safe-area-inset-bottom,0px))}
+footer .wrap{padding-top:24px;border-top:1px solid var(--iline)}
 
-@media(max-width:960px){
- .shell{display:block}
- .rail{position:static;height:auto;padding:20px 24px;border-right:0;border-bottom:1px solid var(--line);flex-direction:row;align-items:center;gap:24px}
- .rail h1,.rail .role,.rail .contact{display:none}
- .rail nav{margin:0;flex-direction:row;overflow-x:auto;gap:4px;flex:1}
- .rail nav a{border-left:0;border-bottom:2px solid transparent;padding:6px 10px;white-space:nowrap}
- .rail nav a.on{border-bottom-color:var(--accent)}
- .stage{margin:0;width:64px;height:64px}
- .stage svg,.tag,.mark{display:none}
- html{scroll-padding-top:96px}
- .rail{position:sticky;top:0;z-index:20;padding:12px 20px;background:rgba(14,17,22,.92);backdrop-filter:blur(8px)}
- section{padding:64px 0}
- .row{grid-template-columns:1fr;gap:6px}
- .flag{grid-template-columns:1fr;gap:40px}
- .figures{grid-template-columns:repeat(2,1fr)}
- .academic,.strip{grid-template-columns:1fr}
- .lb-box{grid-template-columns:1fr;overflow:auto}
- .lb-box img{max-height:50vh}
- .ledger td.yr,.ledger th:nth-child(2){display:none}
+/* Motion */
+.hero h1{max-width:none}
+.ln{display:block;overflow:hidden;padding-bottom:.08em}
+.ln>span{display:block;transform:translateY(105%);animation:up 1s cubic-bezier(.2,.7,.2,1) forwards}
+.ln:nth-child(2)>span{animation-delay:.12s}
+@keyframes up{to{transform:none}}
+.hero .role,.hero .actions{opacity:0;animation:fade .9s .45s ease forwards}
+.hero .actions{animation-delay:.6s}
+@keyframes fade{from{transform:translateY(12px)}to{opacity:1;transform:none}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .flagship h2.rv{letter-spacing:-.09em;transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1),letter-spacing 1.2s cubic-bezier(.2,.7,.2,1)}
+.js .flagship h2.rv.in{letter-spacing:-.045em}
+.bar{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--fg);transform:scaleX(0);transform-origin:left}
+nav a{position:relative}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--fg);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav a:hover::after,nav a.on::after{transform:scaleX(1)}
+nav a.on{color:var(--fg)}
+.btn{transition:background .3s,color .3s,transform .3s}
+.btn:hover{transform:translateY(-2px)}
+.row,.press a{transition:padding-left .35s cubic-bezier(.2,.7,.2,1)}
+.row:hover,.press a:hover{padding-left:12px}
+@media(max-width:900px){
+ .facts{grid-template-columns:repeat(2,1fr)}
+ .split{grid-template-columns:1fr}
+ .row,.press a{grid-template-columns:1fr;gap:6px}
+ .flagship dl div{grid-template-columns:1fr;gap:4px}
+ .modules,.awards{grid-template-columns:1fr;gap:32px}
+ nav{gap:20px}
+ .brand{display:none}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv,.js .flagship h2.rv{opacity:1;transform:none;transition:none;letter-spacing:inherit}.js .flagship h2.rv{letter-spacing:-.045em}.ln>span{transform:none;animation:none}.hero .role,.hero .actions{opacity:1;animation:none}.btn,.row,.press a{transition:none}.btn:hover{transform:none}.row:hover,.press a:hover{padding-left:0}}
 </style>
 </head>
 <body>
-<div class="shell">
 
-<aside class="rail">
-  <a class="mark" href="#top">RH</a>
-  <h1>Rayyan Harith<br>Ahmad Rozley</h1>
-  <p class="role">Chief Executive Officer, lco. Corporation</p>
-  <div class="stage" id="stage" aria-hidden="true">
-    <canvas id="r3d"></canvas>
-    <svg id="rlines"></svg>
-    <a class="tag" data-part="bowl" href="#flagship" tabindex="-1">SihatBot</a>
-    <a class="tag" data-part="counter" href="#press" tabindex="-1">Press</a>
-    <a class="tag" data-part="stem" href="#experience" tabindex="-1">Experience</a>
-    <a class="tag" data-part="leg" href="#recognition" tabindex="-1">Recognition</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Rayyan Harith</a>
+    <nav aria-label="Sections">
+      <a href="#profile">Profile</a>
+      <a href="#experience">Experience</a>
+      <a href="#sihatbot">SihatBot</a>
+      <a href="#recognition">Recognition</a>
+      <a href="#press">Press</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
-  <nav aria-label="Sections">
-    <a href="#profile">Profile</a>
-    <a href="#experience">Experience</a>
-    <a href="#flagship">SihatBot</a>
-    <a href="#recognition">Recognition</a>
-    <a href="#press">Press</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <div class="contact">
-    <a class="btn solid" href="mailto:djnoone175@gmail.com">Email</a>
-    <a class="btn ghost" href="https://www.linkedin.com/in/rayyan-harith-ahmad-rozley-322770290/" target="_blank" rel="noopener">LinkedIn</a>
-  </div>
-</aside>
+</header>
 
 <main id="top">
 
+<div class="wrap hero">
+  <h1><span class="ln"><span>Rayyan Harith</span></span><span class="ln"><span>Ahmad Rozley</span></span></h1>
+  <p class="role"><b>Chief Executive Officer</b>, lco. Corporation. Senior programmer, inventor and student at Kolej Yayasan Saad Melaka.</p>
+  <div class="actions">
+    <a class="btn solid" href="mailto:djnoone175@gmail.com">Email</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/rayyan-harith-ahmad-rozley-322770290/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="facts">
+    <div><small>Founder</small><p>CEO of lco. Corporation</p></div>
+    <div><small>Represented Malaysia</small><p>SEAMEO SSYS Regional Congress, 2026</p></div>
+    <div><small>Backed by</small><p>Ministry of Education Malaysia</p><p>UiTM Jasin, Faculty of Computer and Mathematical Sciences</p><p>Kolej Yayasan Saad Melaka</p></div>
+    <div><small>Met with</small><p>MIDA Foreign Investment Division</p><p>MIDA Penang</p><p>InvestPenang</p></div>
+  </div>
+</div>
+
 <section id="profile">
-  <p class="lead">Technology for the gaps in <em>community welfare.</em></p>
-  <p class="sub">I'm Rayyan Harith. I build <strong>human-centric technology</strong>, taking professional-grade tools to people who don't have them. My research and development is fully supported by the <strong>Ministry of Education Malaysia</strong>, from international congresses to regional seed funding.</p>
-  <div class="figures">
-    <div><span>Founder</span><b>CEO of lco. Corporation</b></div>
-    <div><span>Represented Malaysia</span><b>SEAMEO SSYS Regional Congress, 2026</b></div>
-    <div><span>Backed by</span><b class="list"><i>Ministry of Education Malaysia</i><i>Faculty of Computer and Mathematical Sciences (UiTM Jasin)</i><i>Kolej Yayasan Saad Melaka</i></b></div>
-    <div><span>Met with</span><b class="list"><i>MIDA Foreign Investment Division</i><i>MIDA Penang</i><i>InvestPenang</i></b></div>
+  <div class="wrap split">
+    <h2>Profile</h2>
+    <div>
+      <p class="intro">I build technology for the gaps in community welfare.</p>
+      <p class="intro">My focus is human-centric products that bring professional-grade tools to people who don’t have them. My research and development is fully supported by the Ministry of Education Malaysia, from international congresses to regional seed funding.</p>
+    </div>
   </div>
 </section>
 
 <section id="experience">
-  <h2>Experience</h2>
-
-  <div class="row">
-    <div class="when">Jan 2025 – Present</div>
+  <div class="wrap split">
+    <h2>Experience</h2>
     <div>
-      <h3>Technical Founder &amp; CEO</h3>
-      <div class="org">lco. Corporation · Full-time</div>
-      <p>Lead strategy, product direction, and operations, and represent the company in meetings with bodies such as MIDA and InvestPenang to build strategic alliances.</p>
-      <div class="tags"><span>Team leadership</span><span>Meeting planning</span><span>Strategy</span></div>
-      <div class="strip">
-        <button class="tile" data-g="meet" data-t="Meeting with MIDA Penang" data-d="In this meeting with MIDA (Malaysian Investment Development Authority) Penang, we explored Penang’s strategic role in attracting foreign investors to Malaysia, with a strong focus on the rapidly evolving EV landscape and its integration potential.<br><br>Grateful for the valuable insights shared by:<br>- Mr. Muhammad Ghaddaffi Sardar Mohamed, Director – MIDA Penang"><img src="/img/midapenang_image.png" alt="Meeting with MIDA Penang"></button>
-        <button class="tile" data-g="meet" data-t="Meeting with InvestPenang" data-d="Discussed Malaysia's strategies to attract foreign investors and Penang's transformative role in growth.<br><br>Insights shared by:<br>- Mr. Lee Yoeu Chek, Vice President, Head – Manufacturing Development<br>- Mr. Muhammad Amirul Faiz Hussin, Executive – Manufacturing Development"><img src="/img/investpenang_image.png" alt="Meeting with InvestPenang"></button>
-        <button class="tile" data-g="meet" data-t="MIDA Foreign Investment Division" data-d="Strategic discussion with the Foreign Investment Division of MIDA regarding matters about foreign investments and potential international outreach with the UAE.<br><br>Insights shared by:<br>- Mdm. Siti Runiza Mohd. Zaini, Deputy Director – MIDA Foreign Investment Division<br>- Mr. Wan Ahmad Emir Faiz Hishamnuri, Administrative Officer – MIDA Foreign Investment Division"><img src="/img/midafid_image.png" alt="MIDA Foreign Investment Division"></button>
+      <div class="row">
+        <div class="when">Jan 2025 to present</div>
+        <div>
+          <h3>Technical Founder and CEO</h3>
+          <div class="org">lco. Corporation, full-time</div>
+          <p>Lead strategy, product direction and operations. Represent the company in meetings with bodies such as MIDA and InvestPenang to build strategic alliances.</p>
+          <div class="skills">Team leadership, meeting planning, strategy</div>
+          <div class="meetings">
+            <div><b>MIDA Penang</b><span>Penang’s role in attracting foreign investors to Malaysia, with a focus on the EV landscape. Shared by Mr. Muhammad Ghaddaffi Sardar Mohamed, Director.</span></div>
+            <div><b>InvestPenang</b><span>Malaysia’s strategies for attracting foreign investors and Penang’s role in growth. Shared by Mr. Lee Yoeu Chek, Vice President, Head of Manufacturing Development, and Mr. Muhammad Amirul Faiz Hussin, Executive.</span></div>
+            <div><b>MIDA Foreign Investment Division</b><span>Foreign investment and potential international outreach with the UAE. Shared by Mdm. Siti Runiza Mohd. Zaini, Deputy Director, and Mr. Wan Ahmad Emir Faiz Hishamnuri, Administrative Officer.</span></div>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-
-  <div class="row">
-    <div class="when">2024 – 2025</div>
-    <div>
-      <h3>Senior Programmer</h3>
-      <div class="org">Vanda Interactive · Contract</div>
-      <p>Promoted to lead the Terengganu Department: owning Lua architecture, running code reviews, and mentoring engineers, acting as a Staff Engineer for cross-departmental technical strategy.</p>
-      <div class="tags"><span>Lua</span><span>Software architecture</span><span>Team management</span></div>
-      <div class="sub-role">
-        <h4>Programmer (earlier role)</h4>
-        <p>Core gameplay mechanics and script optimization for internal interactive systems.</p>
+      <div class="row">
+        <div class="when">2024 to 2025</div>
+        <div>
+          <h3>Senior Programmer</h3>
+          <div class="org">Vanda Interactive, contract</div>
+          <p>Promoted to lead the Terengganu Department. Owned Lua architecture, ran code reviews and mentored engineers, acting as a staff engineer for cross-departmental technical strategy.</p>
+          <p>Earlier role as Programmer: core gameplay mechanics and script optimization for internal interactive systems.</p>
+          <div class="skills">Lua, software architecture, team management</div>
+        </div>
       </div>
-    </div>
-  </div>
-
-  <div class="row">
-    <div class="when">2024 – 2025</div>
-    <div>
-      <h3>Professional Apprenticeship</h3>
-      <div class="org">MYSverse / Hornbill Interactive</div>
-      <p>Selected through the <a class="link" href="https://dev.mysver.se/sap-2024/">2024 Scripter Apprenticeship Program</a>. Built UI and gameplay mechanics in Lua for Roblox-based environments, focused on performance scaling and player engagement.</p>
-    </div>
-  </div>
-
-  <div class="row">
-    <div class="when">2023</div>
-    <div>
-      <h3>Software Engineering Essentials</h3>
-      <div class="org">IBM · Certification</div>
-      <p>Verified expertise in core engineering principles and enterprise software methodologies.</p>
-      <p style="margin-top:10px"><a class="link" target="_blank" rel="noopener" href="https://www.linkedin.com/redir/redirect/?url=https%3A%2F%2Fwww.credly.com%2Fbadges%2F07be7cfe-8c81-4274-99c1-b4c693d7b116%2Flinked_in_profile&urlhash=UsHH&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B%2Bem3%2FqUQRXuaQZR1vy3fkg%3D%3D">View credential</a></p>
+      <div class="row">
+        <div class="when">2024 to 2025</div>
+        <div>
+          <h3>Professional Apprenticeship</h3>
+          <div class="org">MYSverse / Hornbill Interactive</div>
+          <p>Selected through the <a class="link" href="https://dev.mysver.se/sap-2024/">2024 Scripter Apprenticeship Program</a>. Built UI and gameplay mechanics in Lua for Roblox-based environments, focused on performance scaling and player engagement.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">2023</div>
+        <div>
+          <h3>Software Engineering Essentials</h3>
+          <div class="org">IBM, certification</div>
+          <p>Core engineering principles and enterprise software methodologies.</p>
+          <p><a class="link" target="_blank" rel="noopener" href="https://www.credly.com/badges/07be7cfe-8c81-4274-99c1-b4c693d7b116/linked_in_profile">View credential</a></p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="flagship">
-  <div class="flag">
-    <div>
-      <img class="logo" src="/img/sihatbot_logo.png" alt="SihatBot">
-      <span class="grant">$1,000 USD seed grant winner</span>
-      <p>A comprehensive application connecting people with telemedicine. SihatBot bridges the gap between the first symptom and professional care: a digital first-responder tool built for accessibility and speed.</p>
-      <dl>
-        <div><dt>Recognition</dt><dd>3 gold, 3 silver, 1 bronze at SEAMEO SSYS; 1 gold at the Malaysian International Young Inventor's Olympiad</dd></div>
-        <div><dt>Backing</dt><dd>Fully sponsored and supported by MOE Malaysia</dd></div>
-        <div><dt>Consulted</dt><dd>Universiti Kebangsaan Malaysia (UKM), Universiti Teknologi MARA Jasin (UiTM), and medical professionals</dd></div>
-        <div><dt>Stack</dt><dd>Kotlin/Gradle (Android), JavaScript/ExpressJS (web), MongoDB</dd></div>
-      </dl>
-    </div>
-    <div class="phones">
-      <button class="tile" data-g="app" data-t="MediScan Feature" data-d="Utilizes the user's camera to assess surface-level injury/disease for it to be crosschecked with the database using a custom and fact-checked dataset."><img src="/img/mediscan_image.png" alt="MediScan"></button>
-      <button class="tile" data-g="app" data-t="Telemedicine Connectivity" data-d="Hospitrack uses the user's location to locate the nearest clinic or hospital should the scan output as severe for the user to seek further professional assistance."><img src="/img/hospitrack_image.png" alt="Hospitrack"></button>
-      <button class="tile" data-g="app" data-t="AI Symptom Triage" data-d="MediHelper, the core logic engine of SihatBot. This module guides users through a series of diagnostic questions to determine the severity of their condition using localized medical data."><img src="/img/medihelper_image.png" alt="MediHelper"></button>
+<section id="sihatbot" class="flagship">
+  <div class="wrap">
+    <h2>SihatBot</h2>
+    <p class="lead">A telemedicine app that bridges the gap between the first symptom and professional care. A digital first-responder tool built for accessibility and speed.</p>
+    <span class="grant">USD 1,000 seed grant winner</span>
+    <dl>
+      <div><dt>Recognition</dt><dd>3 gold, 3 silver and 1 bronze at SEAMEO SSYS. 1 gold at the Malaysia International Young Inventor’s Olympiad.</dd></div>
+      <div><dt>Backing</dt><dd>Fully sponsored and supported by the Ministry of Education Malaysia.</dd></div>
+      <div><dt>Consulted</dt><dd>Universiti Kebangsaan Malaysia (UKM), Universiti Teknologi MARA Jasin (UiTM) and medical professionals.</dd></div>
+      <div><dt>Stack</dt><dd>Kotlin and Gradle (Android), JavaScript and ExpressJS (web), MongoDB.</dd></div>
+    </dl>
+    <div class="modules">
+      <div><h3>MediScan</h3><p>Uses the camera to assess surface-level injury or disease and cross-checks it against a custom, fact-checked dataset.</p></div>
+      <div><h3>Hospitrack</h3><p>Uses the user’s location to find the nearest clinic or hospital when a scan result is severe.</p></div>
+      <div><h3>MediHelper</h3><p>The core logic engine. Guides users through diagnostic questions to determine severity using localized medical data.</p></div>
     </div>
   </div>
 </section>
 
 <section id="recognition">
-  <h2>Recognition</h2>
-  <table class="ledger">
-    <thead><tr><th>Event</th><th>Year</th><th>Result</th></tr></thead>
-    <tbody>
-      <tr><td>14th SEAMEO SSYS Regional Congress<div class="note">Represented Malaysia with SihatBot; $1,000 seed grant for implementation across the region.</div></td><td class="yr">2026</td>
-        <td><div class="res"><span><i class="g"></i>3 Gold</span><span><i class="s"></i>3 Silver</span><span><i class="b"></i>1 Bronze</span></div></td></tr>
-      <tr><td>Scouts Association of Malaysia<div class="note">The third highest honor in Malaysian scouting, for community impact and leadership.</div></td><td class="yr">2026</td>
-        <td><div class="res"><span><i class="h"></i>National Chief Scout Award</span><span><i class="h"></i>National Chief Scout Commissioner Award</span></div></td></tr>
-      <tr><td>Malaysia International Young Inventor's Olympiad</td><td class="yr">2024–25</td>
-        <td><div class="res"><span><i class="g"></i>2 Gold</span><span><i class="b"></i>1 Bronze</span></div></td></tr>
-      <tr><td>STARCONFEX<div class="note">Rapid application development, three consecutive years.</div></td><td class="yr">2023–26</td>
-        <td><div class="res"><span><i class="g"></i>2 Gold</span><span><i class="s"></i>1 Silver</span><span><i class="b"></i>1 Bronze</span></div></td></tr>
-    </tbody>
-  </table>
-
-  <div class="academic">
-    <div>
-      <div class="imgs"><img src="img/leadership award.svg" alt=""><img src="img/leadership award.svg" alt=""><img src="img/leadership award.svg" alt=""><img src="img/leadership award.svg" alt=""></div>
-      <h3>Leadership Award, Gold ×4</h3><p>Awarded by KYS Melaka for outstanding leadership and service.</p>
+  <div class="wrap">
+    <h2 style="margin-bottom:48px">Recognition</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Event</th><th>Year</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>14th SEAMEO SSYS Regional Congress<small>Represented Malaysia with SihatBot. USD 1,000 seed grant for implementation across the region.</small></td><td class="yr">2026</td><td>3 gold, 3 silver, 1 bronze</td></tr>
+          <tr><td>Scouts Association of Malaysia<small>The third highest honor in Malaysian scouting, for community impact and leadership.</small></td><td class="yr">2026</td><td>National Chief Scout Award<br>National Chief Scout Commissioner Award</td></tr>
+          <tr><td>Malaysia International Young Inventor’s Olympiad</td><td class="yr">2024 to 2025</td><td>2 gold, 1 bronze</td></tr>
+          <tr><td>STARCONFEX<small>Rapid application development, three consecutive years.</small></td><td class="yr">2023 to 2026</td><td>2 gold, 1 silver, 1 bronze</td></tr>
+        </tbody>
+      </table>
     </div>
-    <div>
-      <div class="imgs"><img src="img/cocurriculum award.svg" alt=""><img src="img/plat_cocu_award.svg" alt=""><img src="img/cocurriculum award.svg" alt=""><img src="img/plat_cocu_award.svg" alt=""></div>
-      <h3>Cocurriculum Award, Gold &amp; Platinum ×4</h3><p>Exceptional performance in cocurricular activities.</p>
-    </div>
-    <div>
-      <div class="imgs"><img src="img/2023_coding_award.svg" alt=""><img src="img/2024_coding_award.svg" alt=""><img src="img/2025_coding_award.svg" alt=""></div>
-      <h3>Best in Coding Award, Gold ×3</h3><p>Excellence in programming and software development.</p>
+    <div class="awards">
+      <div><h3>Leadership Award, Gold ×4</h3><p>Awarded by KYS Melaka for outstanding leadership and service.</p></div>
+      <div><h3>Cocurriculum Award, Gold and Platinum ×4</h3><p>Exceptional performance in cocurricular activities.</p></div>
+      <div><h3>Best in Coding Award, Gold ×3</h3><p>Excellence in programming and software development.</p></div>
     </div>
   </div>
 </section>
 
 <section id="press">
-  <h2>In the news</h2>
-  <p class="sub" style="margin-bottom:32px">Featured for achievements at the 14th SEAMEO SSYS Congress, representing Malaysia.</p>
-  <div class="row"><div class="when">Sinar Bestari</div><div><a class="link" target="_blank" rel="noopener" href="https://sinarbestari.sinarharian.com.my/article/649173/sekolah-menengah/dua-pelajar-kysm-melaka-juara-ssys-2026-bukti-anak-malaysia-mampu-berinovasi/dua-pelajar-kysm-melaka-juara-ssys-2026-bukti-anak-malaysia-mampu-berinovasi">Dua pelajar KYSM Melaka juara SSYS 2026</a></div></div>
-  <div class="row"><div class="when">Utusan Malaysia</div><div><a class="link" target="_blank" rel="noopener" href="https://www.utusan.com.my/nasional/2026/03/pelajar-kolej-yayasan-saad-cemerlang-saintis-muda-seameo-2026/">Pelajar Kolej Yayasan Saad cemerlang Saintis Muda SEAMEO 2026</a></div></div>
-  <div class="row"><div class="when">Kosmo Digital</div><div><a class="link" target="_blank" rel="noopener" href="https://www.kosmo.com.my/2026/04/01/kejayaan-besar-kysm-di-peringkat-asean/">Kejayaan besar KYSM di peringkat ASEAN</a></div></div>
+  <div class="wrap split">
+    <div>
+      <h2>In the news</h2>
+      <p style="margin-top:16px;color:var(--mut);max-width:28ch">Coverage of the 14th SEAMEO SSYS Congress, where Rayyan represented Malaysia.</p>
+    </div>
+    <div class="press">
+      <a target="_blank" rel="noopener" href="https://sinarbestari.sinarharian.com.my/article/649173/sekolah-menengah/dua-pelajar-kysm-melaka-juara-ssys-2026-bukti-anak-malaysia-mampu-berinovasi/dua-pelajar-kysm-melaka-juara-ssys-2026-bukti-anak-malaysia-mampu-berinovasi"><span class="when">Sinar Bestari</span><span>Dua pelajar KYSM Melaka juara SSYS 2026</span></a>
+      <a target="_blank" rel="noopener" href="https://www.utusan.com.my/nasional/2026/03/pelajar-kolej-yayasan-saad-cemerlang-saintis-muda-seameo-2026/"><span class="when">Utusan Malaysia</span><span>Pelajar Kolej Yayasan Saad cemerlang Saintis Muda SEAMEO 2026</span></a>
+      <a target="_blank" rel="noopener" href="https://www.kosmo.com.my/2026/04/01/kejayaan-besar-kysm-di-peringkat-asean/"><span class="when">Kosmo Digital</span><span>Kejayaan besar KYSM di peringkat ASEAN</span></a>
+    </div>
+  </div>
 </section>
 
-<section id="contact" class="cta">
-  <h2>Open to collaborations in business and innovation.</h2>
-  <p class="sub">Reach out for partnerships, research, or product work.</p>
-  <div class="actions">
-    <a class="btn solid" href="mailto:djnoone175@gmail.com">Send an email</a>
-    <a class="btn ghost" href="https://www.linkedin.com/in/rayyan-harith-ahmad-rozley-322770290/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Open to collaborations in business and innovation.</h2>
+    <p>Get in touch about partnerships, research or product work.</p>
+    <div class="actions">
+      <a class="btn solid" href="mailto:djnoone175@gmail.com">Send an email</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/rayyan-harith-ahmad-rozley-322770290/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div>
   </div>
-  <footer>© 2026 Rayyan Harith Ahmad Rozley</footer>
 </section>
 
 </main>
-</div>
 
-<div id="lb" role="dialog" aria-modal="true" aria-label="Media viewer">
-  <div class="lb-ctl"><button id="lb-prev" aria-label="Previous">Prev</button><button id="lb-next" aria-label="Next">Next</button><button id="lb-x" aria-label="Close">Close</button></div>
-  <div class="lb-box"><div class="pic"><img id="lb-img" alt=""></div><div class="txt"><h3 id="lb-t"></h3><div id="lb-d"></div></div></div>
-</div>
+<footer><div class="wrap">© 2026 Rayyan Harith Ahmad Rozley</div></footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 (function(){
-  var links=[].slice.call(document.querySelectorAll('.rail nav a'));
-  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
-  function spy(){var y=window.scrollY+160,cur=0;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i===cur)});window.rPart=['','stem','bowl','leg','counter',''][cur]||'';if(window.setRPart)window.setRPart(window.rPart)}
-  addEventListener('scroll',spy,{passive:true});spy();
-
-  /* Exploded-view R: each section pulls its own part out of the letter */
-  (function(){
-    var stage=document.getElementById('stage'),cv=document.getElementById('r3d'),svg=document.getElementById('rlines');
-    if(!window.THREE){stage.hidden=true;return}
-    var still=matchMedia('(prefers-reduced-motion: reduce)').matches,ren;
-    try{ren=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(e){stage.hidden=true;return}
-    ren.setPixelRatio(Math.min(devicePixelRatio||1,2));
-    var scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,1,.1,100),R=new THREE.Group();scene.add(R);
-    scene.add(new THREE.AmbientLight(0xffffff,.6));
-    var key=new THREE.DirectionalLight(0xe8d3a3,.9);key.position.set(4,5,7);scene.add(key);
-
-    function ext(sh,d){var g=new THREE.ExtrudeGeometry(sh,{depth:d,bevelEnabled:true,bevelSize:.05,bevelThickness:.05,bevelSegments:2,curveSegments:20});g.translate(-1.5,-2.05,-d/2);return g}
-    function poly(pts){var s=new THREE.Shape();s.moveTo(pts[0][0],pts[0][1]);for(var i=1;i<pts.length;i++)s.lineTo(pts[i][0],pts[i][1]);s.closePath();return s}
-    var bowl=new THREE.Shape();
-    bowl.moveTo(.7,4.1);bowl.lineTo(1.7,4.1);bowl.bezierCurveTo(2.5,4.1,3,3.65,3,2.9);bowl.bezierCurveTo(3,2.2,2.5,1.55,1.78,1.55);
-    bowl.lineTo(.7,1.55);bowl.lineTo(.7,2.3);bowl.lineTo(1.6,2.3);bowl.bezierCurveTo(2.3,2.3,2.3,3.55,1.6,3.55);bowl.lineTo(.7,3.55);bowl.lineTo(.7,4.1);
-    var counter=new THREE.Shape();
-    counter.moveTo(.78,2.37);counter.lineTo(1.6,2.37);counter.bezierCurveTo(2.2,2.37,2.2,3.48,1.6,3.48);counter.lineTo(.78,3.48);counter.closePath();
-
-    var defs=[
-      {k:'stem',geo:ext(poly([[0,0],[.7,0],[.7,4.1],[0,4.1]]),.9),dir:[-1.1,0,.4]},
-      {k:'bowl',geo:ext(bowl,.9),dir:[.6,.9,.6]},
-      {k:'leg',geo:ext(poly([[1,1.5],[1.8,1.5],[2.7,0],[1.85,0]]),.9),dir:[.7,-.8,.6]},
-      {k:'counter',geo:ext(counter,.35),dir:[.2,0,2.2],ghost:true}
-    ];
-    var muted=new THREE.Color(0x6b7a93),gold=new THREE.Color(0xc9a45c),glow=new THREE.Color(0x3a2e14),none=new THREE.Color(0);
-    var NS='http://www.w3.org/2000/svg';
-    defs.forEach(function(d){
-      d.fill=new THREE.MeshStandardMaterial({color:0x1b222d,metalness:.3,roughness:.55,transparent:true,opacity:d.ghost?.06:.88});
-      d.edge=new THREE.LineBasicMaterial({color:0x6b7a93,transparent:true,opacity:.4});
-      d.g=new THREE.Group();d.g.add(new THREE.Mesh(d.geo,d.fill));d.g.add(new THREE.LineSegments(new THREE.EdgesGeometry(d.geo,28),d.edge));R.add(d.g);
-      d.t=0;
-      d.line=document.createElementNS(NS,'path');d.dot=document.createElementNS(NS,'circle');d.dot.setAttribute('r',2.5);
-      svg.appendChild(d.line);svg.appendChild(d.dot);
-      d.tag=stage.querySelector('.tag[data-part="'+d.k+'"]');
-    });
-
-    var W=1,H=1,compact=false,rot=-.7,rotT=-.7,active='',raf=0,v=new THREE.Vector3();
-    function size(){
-      W=stage.clientWidth;H=stage.clientHeight;if(!W||!H)return;
-      compact=W<170;ren.setSize(W,H,false);cam.aspect=W/H;cam.position.set(0,0,compact?17:13.5);cam.updateProjectionMatrix();
-      var vw=2*cam.position.z*Math.tan(Math.PI/12)*cam.aspect;R.position.x=compact?0:(.3-.5)*vw;
-      kick();
-    }
-    function draw(){
-      R.rotation.set(-.15,rot,0);
-      var sr=stage.getBoundingClientRect();
-      defs.forEach(function(d){
-        d.g.position.set(d.dir[0]*d.t,d.dir[1]*d.t,d.dir[2]*d.t);
-        d.edge.color.copy(muted).lerp(gold,d.t);d.edge.opacity=.4+.55*d.t;
-        d.fill.emissive.copy(none).lerp(glow,d.t);
-        if(d.ghost)d.fill.opacity=.06+.2*d.t;
-      });
-      scene.updateMatrixWorld();ren.render(scene,cam);
-      if(compact)return;
-      defs.forEach(function(d){
-        d.g.getWorldPosition(v);v.project(cam);
-        var x=(v.x+1)/2*W,y=(1-v.y)/2*H,tr=d.tag.getBoundingClientRect(),ax=tr.left-sr.left-4,ay=tr.top-sr.top+tr.height/2;
-        d.line.setAttribute('d','M'+x.toFixed(1)+' '+y.toFixed(1)+'L'+(ax-18)+' '+ay.toFixed(1)+'L'+ax+' '+ay.toFixed(1));
-        d.dot.setAttribute('cx',x.toFixed(1));d.dot.setAttribute('cy',y.toFixed(1));
-        var on=d.t>.5;
-        d.line.setAttribute('stroke',on?'#c9a45c':'#2f3a4d');d.line.setAttribute('stroke-width',on?1.3:1);d.line.setAttribute('fill','none');
-        d.dot.setAttribute('fill',on?'#c9a45c':'#4b5870');
-      });
-    }
-    function frame(){
-      raf=0;var moving=false;
-      rot+=(rotT-rot)*.1;if(Math.abs(rotT-rot)<.0006)rot=rotT;else moving=true;
-      defs.forEach(function(d){var tg=d.k===active?1:0;d.t+=(tg-d.t)*.1;if(Math.abs(tg-d.t)<.003)d.t=tg;else moving=true});
-      draw();if(moving)raf=requestAnimationFrame(frame);
-    }
-    function kick(){if(still){rot=rotT;defs.forEach(function(d){d.t=d.k===active?1:0});draw();return}if(!raf)raf=requestAnimationFrame(frame)}
-    window.setRPart=function(k){active=k||'';defs.forEach(function(d){if(d.tag)d.tag.classList.toggle('on',d.k===active)});kick()};
-    function onScroll(){var max=document.documentElement.scrollHeight-innerHeight,p=max>0?scrollY/max:0;rotT=-.7+p*1.4;kick()}
-    addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',size);
-    size();onScroll();window.setRPart(window.rPart||'');
-  })();
-
-  var lb=document.getElementById('lb'),set=[],i=0,opener=null;
-  var $=function(id){return document.getElementById(id)};
-  function show(){var t=set[i],im=t.querySelector('img');$('lb-img').src=im.src;$('lb-img').alt=im.alt;$('lb-t').textContent=t.dataset.t;$('lb-d').innerHTML=t.dataset.d;$('lb-prev').hidden=$('lb-next').hidden=set.length<2}
-  function open(t){opener=t;set=[].slice.call(document.querySelectorAll('[data-g="'+t.dataset.g+'"]'));i=set.indexOf(t);show();lb.classList.add('open');document.body.style.overflow='hidden';$('lb-x').focus()}
-  function close(){lb.classList.remove('open');document.body.style.overflow='';if(opener)opener.focus()}
-  function step(d){if(set.length<2)return;i=(i+d+set.length)%set.length;show()}
-  [].forEach.call(document.querySelectorAll('.tile'),function(t){t.addEventListener('click',function(){open(t)})});
-  $('lb-x').onclick=close;$('lb-prev').onclick=function(){step(-1)};$('lb-next').onclick=function(){step(1)};
-  lb.addEventListener('click',function(e){if(e.target===lb)close()});
-  addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+var d=document.documentElement;d.classList.add('js');
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var sel='.facts>div,.intro,section h2,.row,.meetings>div,.flagship .lead,.grant,.flagship dl>div,.modules>div,tbody tr,.awards>div,.press a,.contact p,.contact .actions';
+var els=[].slice.call(document.querySelectorAll(sel)),n=new Map();
+els.forEach(function(e){var p=e.parentNode,k=n.get(p)||0;n.set(p,k+1);e.classList.add('rv');e.style.setProperty('--d',Math.min(k,5)*.08+'s')});
+if(rm||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')})}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});els.forEach(function(e){io.observe(e)})}
+var bar=document.createElement('div');bar.className='bar';document.querySelector('header').appendChild(bar);
+var links=[].slice.call(document.querySelectorAll('nav a')),secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+function on(){var m=d.scrollHeight-innerHeight;bar.style.transform='scaleX('+(m>0?scrollY/m:0)+')';var y=scrollY+innerHeight*.35,c=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)c=i});links.forEach(function(a,i){a.classList.toggle('on',i===c)})}
+addEventListener('scroll',on,{passive:true});on();
 })();
 </script>
 </body>
